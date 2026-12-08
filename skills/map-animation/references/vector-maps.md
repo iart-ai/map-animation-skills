@@ -208,6 +208,3 @@ svg.selectAll("path").data(geojson.features).join("path").attr("d", path);
 - **Determinism:** drive all motion from `f` (the quantized frame); no `Date.now()` / `Math.random()` / timers, or stills won't reproduce and CI renders drift.
 - **Label readability while zooming:** counter-scale by `1/scale` or render labels outside the transformed group.
 - The "Vox-style" descriptor is aesthetic shorthand for this editorial map look and implies no affiliation; the skill is named for the technique.
-
----
-Built by **[iart.ai](https://iart.ai/?utm_source=github&utm_medium=readme&utm_campaign=map-animation-skills&utm_content=skill_footer&utm_term=map-animation)** — the AI motion agent for editable, on-brand motion graphics.
